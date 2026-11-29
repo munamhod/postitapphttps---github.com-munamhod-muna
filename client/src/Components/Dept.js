@@ -1,5 +1,5 @@
 const Departments = () => {
-  return <div>Departments123</div>;
+  return <div>Departments IT</div>;
 };
 
 export default Departments;
